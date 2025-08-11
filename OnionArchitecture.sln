@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionArchitecture", "OnionArchitecture\OnionArchitecture.csproj", "{C1C40C90-C052-4FE8-973C-E39CB2818C07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{450414E2-1A4F-40FC-9CD0-6C9AF71ED721}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL", "BL\BL.csproj", "{58637CDE-CC68-40CF-ACFE-FF01DAC97A06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1C40C90-C052-4FE8-973C-E39CB2818C07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1C40C90-C052-4FE8-973C-E39CB2818C07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1C40C90-C052-4FE8-973C-E39CB2818C07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1C40C90-C052-4FE8-973C-E39CB2818C07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{450414E2-1A4F-40FC-9CD0-6C9AF71ED721}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{450414E2-1A4F-40FC-9CD0-6C9AF71ED721}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{450414E2-1A4F-40FC-9CD0-6C9AF71ED721}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{450414E2-1A4F-40FC-9CD0-6C9AF71ED721}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58637CDE-CC68-40CF-ACFE-FF01DAC97A06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58637CDE-CC68-40CF-ACFE-FF01DAC97A06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58637CDE-CC68-40CF-ACFE-FF01DAC97A06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58637CDE-CC68-40CF-ACFE-FF01DAC97A06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1A847ABF-AF37-4682-B2F3-F69BE6C22BE6}
+	EndGlobalSection
+EndGlobal
